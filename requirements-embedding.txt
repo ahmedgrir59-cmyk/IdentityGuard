@@ -1,0 +1,6 @@
+# Use in the isolated .venv-embedding only; existing .venv remains unchanged.
+-r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+torchaudio==2.11.1+cpu
+speechbrain==1.1.2

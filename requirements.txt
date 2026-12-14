@@ -1,0 +1,11 @@
+# Recommended: Python 3.11 on Windows (use a fresh virtual environment).
+streamlit>=1.50,<2
+numpy>=1.26,<3
+pandas>=2.1,<3
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+scikit-image>=0.23,<1
+opencv-python-headless>=4.9,<5
+librosa>=0.10.2,<2
+soundfile>=0.12,<1
+joblib>=1.3,<2
